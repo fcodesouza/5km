@@ -9,180 +9,317 @@
             margin: 0;
             padding: 0;
             box-sizing: border-box;
-            font-family: 'Segoe UI', sans-serif;
+            font-family: 'Segoe UI', Roboto, sans-serif;
         }
 
         body {
-            background: linear-gradient(135deg, #ff9a9e 0%, #fecfef 50%, #fecfef 100%);
-            padding: 15px;
+            background: linear-gradient(135deg, #74ebd5, #acb6e5);
+            padding: 16px;
         }
 
         .container {
-            max-width: 900px;
+            max-width: 960px;
             margin: 0 auto;
-            background-color: #ffffff;
-            border-radius: 24px;
-            padding: 25px;
-            box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+            background: #ffffff;
+            border-radius: 26px;
+            padding: 28px;
+            box-shadow: 0 12px 35px rgba(0,0,0,0.18);
         }
 
         h1 {
             text-align: center;
-            color: #ff477e;
+            color: #2c3e50;
+            font-size: clamp(1.7rem, 4vw, 2.5rem);
             margin-bottom: 10px;
-            font-size: clamp(1.8rem, 4vw, 2.6rem);
         }
 
-        .subtitulo {
+        .header-sub {
             text-align: center;
-            color: #666;
-            margin-bottom: 30px;
-            font-size: 1.1rem;
+            color: #555;
+            font-size: 1.15rem;
+            margin-bottom: 35px;
         }
 
         .semana {
-            margin-bottom: 24px;
-            border-radius: 18px;
-            padding: 20px;
+            border-radius: 20px;
+            padding: 22px;
+            margin-bottom: 22px;
         }
 
-        .base {
-            background-color: #e3f2fd;
-            border-left: 8px solid #2196f3;
+        .s1-4 {
+            background-color: #e8f4fc;
+            border-left: 9px solid #3498db;
         }
 
-        .progressao {
-            background-color: #fff8e1;
-            border-left: 8px solid #ffc107;
+        .s5-8 {
+            background-color: #fffbeb;
+            border-left: 9px solid #f39c12;
         }
 
-        .especifico {
-            background-color: #e8f5e9;
-            border-left: 8px solid #4caf50;
+        .s9-11 {
+            background-color: #eafaf1;
+            border-left: 9px solid #27ae60;
         }
 
-        .tapering {
-            background-color: #fce4ec;
-            border-left: 8px solid #ec407a;
+        .s12 {
+            background-color: #fef2f7;
+            border-left: 9px solid #e74c3c;
         }
 
         h2 {
-            margin-bottom: 15px;
-            font-size: clamp(1.3rem, 3vw, 1.7rem);
+            font-size: clamp(1.2rem, 3vw, 1.6rem);
+            margin-bottom: 16px;
         }
 
-        .dia {
-            background: #fff;
-            padding: 14px;
-            border-radius: 12px;
-            margin-bottom: 12px;
+        .treino {
+            background: #ffffff;
+            padding: 16px;
+            border-radius: 14px;
+            margin-bottom: 14px;
+            box-shadow: 0 3px 10px rgba(0,0,0,0.07);
         }
 
-        .dia strong {
-            color: #333;
-            font-size: 1.05rem;
+        .treino strong {
+            font-size: 1.08rem;
+        }
+
+        .terca {
+            color: #e74c3c;
+        }
+
+        .quinta {
+            color: #2980b9;
+        }
+
+        .sabado {
+            color: #27ae60;
         }
 
         .dicas {
-            background: #fff3e0;
-            border-radius: 18px;
-            padding: 20px;
-            margin-top: 30px;
+            background: #fff3cd;
+            border-radius: 20px;
+            padding: 24px;
+            margin-top: 35px;
         }
 
-        .dicas h2 {
-            color: #ef6c00;
-        }
-
-        @media (max-width: 600px) {
+        @media (max-width: 620px) {
             .container {
-                padding: 16px;
+                padding: 18px;
             }
             .semana {
-                padding: 14px;
+                padding: 16px;
             }
         }
     </style>
 </head>
 <body>
     <div class="container">
-        <h1>🏃‍♀️ Plano de Treino para 5km</h1>
-        <div class="subtitulo">Corrida no dia 07 de março de 2026</div>
+        <h1>🏃‍♀️ Plano de Treino para 5 km</h1>
+        <div class="header-sub">Prova no dia <strong>07 de março de 2026</strong><br>Terça = Fartlek / Tiros | Quinta = Rodagem | Sábado = Longão</div>
 
-        <div class="semana base">
-            <h2>🔵 Semanas 1 a 4 — BASE (Adaptação)</h2>
-            <div class="dia">
-                <strong>Dia 1:</strong> Aquecimento de 5 min caminhando → 1 min corrida / 2 min caminhada (repetir 6 vezes) → Desaquecimento de 5 min caminhando
+        <div class="semana s1-4">
+            <h2>🔵 Semanas 1 a 4 — Fase de Adaptação</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Fartlek)</strong><br>
+                5 min aquecimento → (1 min corrida / 2 min caminhada) × 6 → 5 min desaquecimento
             </div>
-            <div class="dia">
-                <strong>Dia 2:</strong> Caminhada longa leve de 30 a 40 minutos
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Caminhada + corrida leve, total 30 min
             </div>
-            <div class="dia">
-                <strong>Dia 3:</strong> Fortalecimento (agachamento, panturrilha, prancha e abdômen)
-            </div>
-            <div class="dia">
-                <strong>Dia 4:</strong> Descanso absoluto
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                Caminhada longa de 40 min
             </div>
         </div>
 
-        <div class="semana progressao">
-            <h2>🟡 Semanas 5 a 8 — PROGRESSÃO</h2>
-            <div class="dia">
-                <strong>Dia 1:</strong> Aquecimento de 5 min → 2 min corrida / 1 min caminhada (repetir 7 vezes) → Desaquecimento de 5 min
+        <div class="semana s1-4">
+            <h2>🔵 Semana 2</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Fartlek)</strong><br>
+                5 min aquecimento → (1,5 min corrida / 1,5 min caminhada) × 6 → 5 min desaquecimento
             </div>
-            <div class="dia">
-                <strong>Dia 2:</strong> Treino contínuo! Correr o máximo que conseguir, caminhar quando precisar, totalizando 35 a 45 minutos
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Caminhada + corrida leve, total 32 min
             </div>
-            <div class="dia">
-                <strong>Dia 3:</strong> Fortalecimento
-            </div>
-            <div class="dia">
-                <strong>Dia 4:</strong> Descanso absoluto
-            </div>
-        </div>
-
-        <div class="semana especifico">
-            <h2>🟢 Semanas 9 a 11 — ESPECÍFICO</h2>
-            <div class="dia">
-                <strong>Dia 1:</strong> Aquecimento de 5 min → 3 min corrida / 1 min caminhada (repetir 8 vezes) → Desaquecimento de 5 min
-            </div>
-            <div class="dia">
-                <strong>Dia 2:</strong> Treino longo! Tentar completar 4 km inteiros (pode intercalar se precisar!)
-            </div>
-            <div class="dia">
-                <strong>Dia 3:</strong> Fortalecimento
-            </div>
-            <div class="dia">
-                <strong>Dia 4:</strong> Descanso absoluto
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                Caminhada + poucos trechos de corrida, total 42 min
             </div>
         </div>
 
-        <div class="semana tapering">
+        <div class="semana s1-4">
+            <h2>🔵 Semana 3</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Fartlek)</strong><br>
+                5 min aquecimento → (2 min corrida / 1 min caminhada) × 6 → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua o máximo que conseguir, total 35 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                Intercalando corrida e caminhada, total 45 min
+            </div>
+        </div>
+
+        <div class="semana s1-4">
+            <h2>🔵 Semana 4</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Fartlek)</strong><br>
+                5 min aquecimento → (2 min corrida / 1 min caminhada) × 7 → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida leve contínua, total 35 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                Tentar completar 3 km intercalando!
+            </div>
+        </div>
+
+        <div class="semana s5-8">
+            <h2>🟡 Semana 5</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros curtos)</strong><br>
+                5 min aquecimento → 4 × (3 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 38 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                3,2 km intercalando
+            </div>
+        </div>
+
+        <div class="semana s5-8">
+            <h2>🟡 Semana 6</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros curtos)</strong><br>
+                5 min aquecimento → 5 × (3 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 40 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                3,5 km
+            </div>
+        </div>
+
+        <div class="semana s5-8">
+            <h2>🟡 Semana 7</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros)</strong><br>
+                5 min aquecimento → 4 × (4 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 40 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                3,8 km
+            </div>
+        </div>
+
+        <div class="semana s5-8">
+            <h2>🟡 Semana 8</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros)</strong><br>
+                5 min aquecimento → 5 × (4 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 42 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                <strong>4 km!</strong> 🎉
+            </div>
+        </div>
+
+        <div class="semana s9-11">
+            <h2>🟢 Semana 9</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros)</strong><br>
+                5 min aquecimento → 4 × (5 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 42 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                4,2 km
+            </div>
+        </div>
+
+        <div class="semana s9-11">
+            <h2>🟢 Semana 10</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros)</strong><br>
+                5 min aquecimento → 5 × (5 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida contínua de 40 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                4,4 km
+            </div>
+        </div>
+
+        <div class="semana s9-11">
+            <h2>🟢 Semana 11</h2>
+            <div class="treino">
+                <strong class="terca">📅 TERÇA (Tiros)</strong><br>
+                5 min aquecimento → 3 × (8 min corrida / 1 min caminhada) → 5 min desaquecimento
+            </div>
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA (Rodagem)</strong><br>
+                Corrida leve contínua de 35 min
+            </div>
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO (Longão)</strong><br>
+                <strong>4,5 km</strong> (último longão forte!) 💪
+            </div>
+        </div>
+
+        <div class="semana s12">
             <h2>🔴 Semana 12 — TAPERING (Recuperação)</h2>
-            <div class="dia">
-                <strong>Segunda:</strong> Caminhada leve de 20 minutos
+            <div class="treino">
+                <strong class="terca">📅 TERÇA</strong><br>
+                Treino MUITO leve — só 20 min movimentando, sem velocidade!
             </div>
-            <div class="dia">
-                <strong>Quarta:</strong> 15 minutos bem leves, só para movimentar as pernas
+            <div class="treino">
+                <strong class="quinta">📅 QUINTA</strong><br>
+                Caminhada leve de 15 min
             </div>
-            <div class="dia">
-                <strong>Sexta:</strong> Descanso total
+            <div class="treino">
+                <strong class="sabado">📅 SÁBADO</strong><br>
+                Descanso ou caminhada curta de 10 min
             </div>
-            <div class="dia">
-                <strong>Sábado (véspera):</strong> Caminhada muito curta, apenas 10 minutos
-            </div>
-            <div class="dia">
-                <strong>Domingo 07/03:</strong> ✅ DIA DA CORRIDA DE 5 KM! Boa sorte! 💖
+            <div class="treino">
+                <strong>📅 DOMINGO 07/03</strong><br>
+                ✅ <strong>DIA DA PROVA DE 5 KM!!!</strong> 🥰🏃‍♀️
             </div>
         </div>
 
         <div class="dicas">
-            <h2>💡 Dicas importantes</h2>
-            <div class="dia">
-                ✅ Sempre aquecer e desaquecer antes e depois de cada treino!<br>
-                ✅ O fortalecimento evita lesões!<br>
-                ✅ Se sentir dor, pare e descanse!<br>
-                ✅ Hidratação e alimentação são tão importantes quanto o treino! 🍌💧
+            <h2>💡 Dicas Essenciais</h2>
+            <div class="treino">
+                ✅ <strong>Aquecimento e desaquecimento SEMPRE</strong> em todos os treinos!<br>
+                ✅ Fortalecimento nos outros dias da semana (agachamento, prancha, panturrilha) para evitar lesões!<br>
+                ✅ Se sentir dor, pare! O progresso devagar é mais seguro!<br>
+                ✅ Hidratação e alimentação são fundamentais! 🍌💧
             </div>
         </div>
     </div>
